@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>קווי מתח: מגבלות, סקר שדה מגנטי ופתרונות למגרש | רזאור</title>
+<meta name="description" content="מגבלות בנייה ליד קווי מתח עליון, מתח על ומתח גבוה: מה קובע המשרד להגנת הסביבה, איך מודדים ומחשבים בתלת־ממד, ואיך מצמצמים את רצועת ההגבלה בתכנון נכון.">
+<link rel="canonical" href="https://radiationtest.co.il/">
+<meta property="og:type" content="website"><meta property="og:locale" content="he_IL"><meta property="og:site_name" content="קווי מתח: מגבלות ופתרונות">
+<meta property="og:title" content="קווי מתח: מגבלות, סקר שדה מגנטי ופתרונות למגרש | רזאור"><meta property="og:description" content="מגבלות בנייה ליד קווי מתח עליון, מתח על ומתח גבוה: מה קובע המשרד להגנת הסביבה, איך מודדים ומחשבים בתלת־ממד, ואיך מצמצמים את רצועת ההגבלה בתכנון נכון."><meta property="og:url" content="https://radiationtest.co.il/">
+<meta name="theme-color" content="#0F2A3D">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/heebo-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://radiationtest.co.il/#service", "name": "רזאור: קווי מתח, מגבלות ופתרונות", "url": "https://radiationtest.co.il/", "description": "סקרי שדה מגנטי מקווי מתח עליון, מתח על ומתח גבוה, חישובי תלת־ממד והתאמת אזורי שהייה לתוכנית, בהובלת ד״ר לירן רז.", "telephone": "+972-3-6022210", "email": "info@razore.co.il", "areaServed": "IL", "address": {"@type": "PostalAddress", "streetAddress": "ז׳בוטינסקי 61, ב.ס.ר סיטי C, קומה 23", "addressLocality": "פתח תקווה", "addressCountry": "IL"}, "founder": {"@type": "Person", "name": "ד״ר לירן רז", "sameAs": ["https://orcid.org/0000-0003-3894-1781"]}, "parentOrganization": {"@type": "Organization", "name": "רזאור הנדסה וייעוץ בע״מ"}, "knowsAbout": ["שדה מגנטי בתדר רשת החשמל", "קווי מתח עליון", "סידור פאזות", "הטמנת קווי חשמל", "חוק הקרינה הבלתי מייננת"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "קווי מתח: מגבלות ופתרונות", "url": "https://radiationtest.co.il/", "inLanguage": "he-IL", "publisher": {"@id": "https://radiationtest.co.il/#service"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">דלג לתוכן הראשי</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="./"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="10" fill="#0F2A3D"/><path d="M20 6 13 34M20 6l7 28M15.2 25h9.6M16.6 18.5h6.8M11 12h18M12 12v3M28 12v3M20 6v3" stroke="#fff" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M4 30c5-3 10-3 16 0s11 3 16 0" stroke="#E59A5C" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg><span>קווי מתח ומגבלות<small>רזאור · ד״ר לירן רז</small></span></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="mainnav">תפריט</button>
+<nav id="mainnav" class="mainnav" aria-label="ניווט ראשי"><ul><li><a href="restrictions.html">מגבלות ומרחקים</a></li><li><a href="surveys.html">סקרים ודוחות</a></li><li><a href="how-survey.html">איך מבצעים סקר</a></li><li><a href="solutions.html">פתרונות</a></li><li><a href="calculators.html">מחשבונים</a></li><li><a href="faq.html">שאלות ותשובות</a></li><li><a href="contact.html">צור קשר</a></li></ul></nav>
+<a class="btn btn-primary header-cta" href="tel:+97236022210">03-6022210</a>
+</div></header>
+<main id="main"><section class="hero"><div class="wrap hero-grid"><div>
+<span class="kicker">שדה מגנטי מקווי חשמל · 161 ו־400 קילו־וולט · מתח גבוה</span>
+<h1>קווי מתח ליד המגרש? המגבלה לא תמיד גדולה כמו שנראה</h1>
+<p class="lead">המרחקים שמפרסם המשרד להגנת הסביבה הם נקודת מוצא שמרנית. בדיקה מדויקת של הקו הספציפי, של הזרמים בפועל ושל המקומות שבהם אנשים שוהים לאורך זמן מאפשרת לא פעם לצמצם את ההגבלה, ולתכנן את המגרש כך שיהיה שמיש.</p>
+<div class="actions"><a class="btn btn-primary" href="contact.html">לבדיקת מגרש או תוכנית</a><a class="btn btn-ghost" href="restrictions.html">מה המגבלות בפועל</a></div>
+<ul class="trust" aria-label="עקרונות העבודה"><li>בהובלת ד״ר לירן רז</li><li>מדידה לפי נוהל המשרד להגנת הסביבה</li><li>חישוב בתלת־ממד</li><li>תיאום מול בעל הרשת והרשויות</li></ul>
+</div><div class="hero-art"><svg viewBox="0 0 620 440" role="img" aria-labelledby="hero-t hero-d"><title id="hero-t">איור: חתך של קו מתח עליון ומגרש סמוך</title>
+<desc id="hero-d">עמוד חשמל עם מוליכים, קווי שדה שנחלשים עם המרחק, ומגרש שבו השימושים הארעיים כמו חניה ושטח ירוק קרובים לקו והבניין עם אזורי השהייה הממושכת רחוק ממנו.</desc>
+<rect width="620" height="440" rx="14" fill="#F6F5F1"/>
+<rect x="0" y="360" width="620" height="80" fill="#E9E6DC"/>
+<g fill="none" stroke="#0B6A70" stroke-opacity=".55" stroke-width="1.6">
+<ellipse cx="150" cy="120" rx="70" ry="62"/><ellipse cx="150" cy="120" rx="130" ry="120" stroke-opacity=".38"/><ellipse cx="150" cy="120" rx="215" ry="205" stroke-opacity=".24"/><ellipse cx="150" cy="120" rx="320" ry="300" stroke-opacity=".14"/></g>
+<g stroke="#0F2A3D" stroke-width="3" fill="none" stroke-linecap="round"><path d="M150 40 118 360M150 40l32 320M124 300h52M130 240h40M136 180h28M141 125h18"/><path d="M96 80h108M104 120h92M110 160h80"/></g>
+<g fill="#A3480F"><circle cx="98" cy="86" r="6"/><circle cx="202" cy="86" r="6"/><circle cx="106" cy="126" r="6"/><circle cx="194" cy="126" r="6"/><circle cx="112" cy="166" r="6"/><circle cx="188" cy="166" r="6"/></g>
+<rect x="250" y="335" width="120" height="25" rx="4" fill="#C9D6CF"/><text x="310" y="352" font-size="13" text-anchor="middle" fill="#16212B" font-family="Heebo,Arial">חניה ושטח ירוק</text>
+<rect x="400" y="150" width="170" height="210" rx="6" fill="#fff" stroke="#0F2A3D" stroke-width="2.5"/>
+<g fill="#E7EDF2" stroke="#0F2A3D" stroke-opacity=".4"><rect x="418" y="172" width="38" height="30"/><rect x="514" y="172" width="38" height="30"/><rect x="418" y="226" width="38" height="30"/><rect x="514" y="226" width="38" height="30"/><rect x="418" y="280" width="38" height="30"/><rect x="514" y="280" width="38" height="30"/></g>
+<rect x="400" y="150" width="34" height="210" fill="#F8EADF" stroke="#A3480F" stroke-opacity=".6"/>
+<text x="485" y="140" font-size="13" text-anchor="middle" fill="#16212B" font-family="Heebo,Arial">אזורי שהייה ממושכת</text>
+<text x="417" y="385" font-size="12" text-anchor="middle" fill="#6E2E06" font-family="Heebo,Arial">חדרי שירות</text>
+<path d="M150 405H400" stroke="#4B5661" stroke-width="1.5" marker-end="url(#ar)" marker-start="url(#ar)"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#4B5661"/></marker></defs>
+<text x="275" y="428" font-size="13" text-anchor="middle" fill="#16212B" font-family="Heebo,Arial">המרחק נבדק לפי מיקום השהייה, לא לפי קו המגרש</text>
+</svg></div></div></section>
+
+<section class="section"><div class="wrap">
+<h2>שלוש עובדות שמשנות את התמונה</h2>
+<div class="grid g3">
+<div class="card"><span class="num">1</span><h3>אין סף מחייב בתקנות</h3><p>לפי <a href="https://www.gov.il/he/pages/radiation_of_electrical_frequency" rel="noopener" target="_blank">עמוד המשרד להגנת הסביבה על קרינה בתדרי רשת החשמל<span class="sr"> (נפתח בחלון חדש)</span></a>, נכון להיום אין תקנות שקובעות סף לעוצמת השדה המגנטי. המשרד פועל לפי עקרון הזהירות המונעת ומפרסם המלצות לתכנון.</p></div>
+<div class="card"><span class="num">2</span><h3>המרחקים הם ברירת מחדל</h3><p>טבלת המרחקים של המשרד מבוססת על הנחות כלליות. המשרד עצמו מציין שאפשר להקטין אותם בעזרת מדידה מנורמלת לזרם, חישוב לפי נתוני המתקן הספציפי או תיאום אמצעי הפחתה עם בעל המתקן.</p></div>
+<div class="card"><span class="num">3</span><h3>מה שקובע הוא מקום השהייה</h3><p>ההמלצה מתייחסת לחשיפה רצופה וממושכת: שהייה של ארבע שעות לפחות ביממה, חמישה ימים לפחות בשבוע. חניה, מחסן או מעבר אינם אזור שהייה ממושכת, ולכן אפשר למקם אותם קרוב יותר לקו.</p></div>
+</div></div></section>
+
+<section class="section alt"><div class="wrap">
+<h2>מה אפשר לעשות כשיש קו על המגרש</h2>
+<p class="prose">כמעט לכל מגרש יש פתרון. השאלה היא איזה שילוב של בדיקה, תכנון ותיאום מתאים לו. אלה הכלים העיקריים, מהזול והמהיר אל המורכב:</p>
+<div class="grid g4">
+<a class="card" href="measurement-vs-calculation.html"><h3>חישוב מדויק</h3><p>החלפת ההנחות הכלליות בנתוני הקו האמיתיים: גובה המוליכים, הגאומטריה, קוטר המוליך והזרם.</p><span class="more">מדידה מול חישוב</span></a>
+<a class="card" href="occupancy-zones.html"><h3>תכנון אזורי שהייה</h3><p>העברת השימושים הממושכים לאזורים שבהם השדה נמוך, והצבת שימושים ארעיים ליד הקו.</p><span class="more">תכנון על המגרש</span></a>
+<a class="card" href="phase-arrangement.html"><h3>סידור פאזות</h3><p>בקווים דו־מעגליים, סדר הפאזות בין המעגלים משפיע מאוד על השדה במרחק. שינוי הסדר נעשה על ידי בעל הקו.</p><span class="more">איך זה עובד</span></a>
+<a class="card" href="undergrounding-relocation.html"><h3>הטמנה או העתקה</h3><p>פתרונות יקרים וארוכים יותר, שתלויים במדיניות רשות החשמל ובהסכמת בעל הרשת. לפעמים הם הפתרון הנכון.</p><span class="more">הטמנה והעתקה</span></a>
+</div></div></section>
+
+<section class="section"><div class="wrap layout"><div class="prose">
+<h2>למה סקר בתלת־ממד</h2>
+<p>השדה המגנטי סביב קו עילי אינו רצועה אחידה. הוא תלוי במרחק מכל אחד מהמוליכים, ולכן משתנה עם הגובה מעל הקרקע, עם המרחק מציר הקו ועם מיקום העמודים לאורך התוואי. בקומה העליונה של בניין סמוך השדה יכול להיות גבוה מאשר בקומת הקרקע, ובאמצע המפתח בין שני עמודים, היכן שהמוליכים שוקעים, הוא בדרך כלל גבוה יותר מאשר ליד העמוד.</p>
+<p>לכן אנחנו בונים מודל של הקו ושל המבנה המתוכנן ובודקים את השדה בכל קומה ובכל אזור שימוש. התוצאה היא מפה של המקומות שבהם אפשר לתכנן שהייה ממושכת, ושל המקומות שמתאימים לשימושים אחרים. המשרד להגנת הסביבה ממליץ בעצמו על איורים תלת־ממדיים בדוח הערכת רמות החשיפה (<a href="https://www.gov.il/BlobFolder/service/type-permit/he/exposure-level.docx" rel="noopener" target="_blank">הנחיות להכנת דוח הערכת רמות חשיפה<span class="sr"> (נפתח בחלון חדש)</span></a>).</p>
+<h2>למי זה מתאים</h2>
+<ul><li>יזמים ובעלי קרקע שמגרשם נמצא ברצועת השפעה של קו 161 או 400 קילו־וולט.</li>
+<li>אדריכלים ומתכנני ערים שמכינים תוכנית מפורטת או בקשה להיתר ליד קו מתח.</li>
+<li>רשויות מקומיות וועדות תכנון שצריכות נתונים מדויקים לפני החלטה.</li>
+<li>מוסדות חינוך ומבני ציבור ליד קווים קיימים.</li>
+<li>בעלי בתים שרוצים לדעת מה המצב בפועל.</li></ul>
+</div><aside class="aside" aria-label="מחשבונים">
+<div class="card"><h3>מחשבון שדה לפי מרחק</h3><p>הזינו זרם וגאומטריה וקבלו פרופיל אינדיקטיבי של השדה לפי המרחק מציר הקו.</p><a class="btn btn-dark" href="calc-field.html">למחשבון</a></div>
+<div class="card"><h3>השוואת סידורי פאזות</h3><p>איך סדר הפאזות בקו דו־מעגלי משנה את השדה במרחק.</p><a class="btn btn-ghost" href="calc-phases.html">להשוואה</a></div>
+<div class="note cu"><strong>תוצאות המחשבונים אינדיקטיביות בלבד</strong>הם מיועדים להבנה ולהמחשה, ואינם מחליפים סקר או דוח הערכת חשיפה.</div>
+</aside></div></section>
+
+<section class="section alt"><div class="wrap">
+<h2>איך מתנהל תהליך עבודה</h2>
+<div class="grid g4">
+<div class="card"><span class="num">1</span><h3>איסוף נתונים</h3><p>תשריט, תוכנית, כתובת וגוש וחלקה. אנחנו מזהים את סוג הקו ומבקשים את נתוני הזרם מבעל הרשת כשצריך.</p></div>
+<div class="card"><span class="num">2</span><h3>מדידה בשטח</h3><p>סריקה ומדידה לפי נוהל המדידה של המשרד להגנת הסביבה, כולל נקודות במרחקים עולים מציר הקו.</p></div>
+<div class="card"><span class="num">3</span><h3>מודל וחישוב</h3><p>חישוב בתלת־ממד לזרם המרבי האופייני, בכל קומה ובכל אזור שימוש, והשוואה למדידה.</p></div>
+<div class="card"><span class="num">4</span><h3>פתרון ותיאום</h3><p>הצעת תכנון אזורי שהייה ואמצעי הפחתה, ודוח שאפשר להגיש לרשויות ולבעל הקו.</p></div>
+</div>
+<p style="margin-top:1.2rem"><a href="how-survey.html">פירוט מלא: איך מבצעים סקר שדה מגנטי</a> · <a href="sample-report.html">מבנה דוח לדוגמה</a> · <a href="authorities.html">עבודה מול הרשויות</a></p>
+</div></section>
+<section class="cta-band"><div class="wrap">
+<h2>יש לכם מגרש, תוכנית או מבנה ליד קו מתח?</h2>
+<p>שלחו לנו תשריט או כתובת ונחזור עם הערכה ראשונית של מה כדאי לבדוק, בהיקף שמתאים לשלב התכנון.</p>
+<div class="actions"><a class="btn btn-primary" href="contact.html">לבקשת הצעת מחיר</a><a class="btn btn-ghost" href="tel:+97236022210">03-6022210</a></div>
+</div></section></main>
+<footer class="site-footer"><div class="wrap"><div class="cols">
+<div><img class="foot-logo" src="assets/brand/razore-logo-light.svg" alt="רזאור" width="150" height="45" loading="lazy">
+<p>סקרי שדה מגנטי מקווי חשמל, חישובים בתלת־ממד וליווי מול הרשויות, בהובלת ד״ר לירן רז.</p>
+<p>טלפון משרד: <a href="tel:+97236022210">03-6022210</a><br>דוא״ל: <a href="mailto:info@razore.co.il">info@razore.co.il</a></p>
+<p>באתרי הקבוצה: <a href="https://krina.co.il/">בדיקות קרינה בבית ובפרויקט</a></p></div>
+<div><h2>מגבלות ומדידה</h2><ul><li><a href="restrictions.html">מגבלות ומרחקים</a></li><li><a href="surveys.html">סקרים ודוחות שפורסמו</a></li><li><a href="how-survey.html">איך מבצעים סקר</a></li><li><a href="measurement-vs-calculation.html">מדידה מול חישוב</a></li><li><a href="sample-report.html">מבנה דוח לדוגמה</a></li></ul></div><div><h2>פתרונות</h2><ul><li><a href="solutions.html">כל הפתרונות</a></li><li><a href="phase-arrangement.html">סידור פאזות</a></li><li><a href="undergrounding-relocation.html">הטמנה והעתקת קו</a></li><li><a href="occupancy-zones.html">תכנון אזורי שהייה</a></li><li><a href="authorities.html">עבודה מול הרשויות</a></li></ul></div><div><h2>כלים ומידע</h2><ul><li><a href="calc-field.html">מחשבון שדה לפי מרחק</a></li><li><a href="calc-phases.html">השוואת סידורי פאזות</a></li><li><a href="faq.html">שאלות ותשובות</a></li><li><a href="glossary.html">מילון מונחים</a></li><li><a href="contact.html">בקשת הצעת מחיר</a></li></ul></div></div>
+<div class="legal">רזאור הנדסה וייעוץ בע״מ · ז׳בוטינסקי 61, ב.ס.ר סיטי C, קומה 23, פתח תקווה ·
+<a href="accessibility.html">הצהרת נגישות</a> · <a href="privacy.html">מדיניות פרטיות</a> · <a href="terms.html">תנאי שימוש</a> · <a href="glossary.html">מילון מונחים</a><br>
+המידע באתר הוא מידע מקצועי כללי ואינו מחליף סקר, חוות דעת או הנחיה של רשות מוסמכת.</div>
+</div></footer>
+<div class="cookie" id="cookie" role="region" aria-label="הודעת עוגיות"><p>האתר אינו משתמש בעוגיות מעקב או בכלי אנליטיקה. הדפדפן שומר רק את סגירת ההודעה ואת העדפות הנגישות. פרטים ב<a href="privacy.html">מדיניות הפרטיות</a>.</p><button class="btn btn-dark" id="cookie-ok" type="button">הבנתי</button></div>
+<script src="assets/site.js" defer></script>
+<script src="a11y-widget.js" defer data-statement="accessibility.html"></script>
+</body></html>

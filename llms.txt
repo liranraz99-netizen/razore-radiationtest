@@ -1,0 +1,17 @@
+# קווי מתח: מגבלות ופתרונות (radiationtest.co.il)
+> אתר מקצועי של רזאור הנדסה וייעוץ בע״מ, בהובלת ד״ר לירן רז, על שדה מגנטי מקווי מתח עליון, מתח על ומתח גבוה בישראל: המגבלות וההמלצות של המשרד להגנת הסביבה, אופן ביצוע סקר, מדידה מול חישוב, ופתרונות לצמצום המגבלה.
+
+## עמודים מרכזיים
+- [מגבלות ומרחקים](https://radiationtest.co.il/restrictions.html): ערכי הייחוס 2 ו־4 mG וטבלאות המרחקים של המשרד להגנת הסביבה.
+- [סקרים ודוחות](https://radiationtest.co.il/surveys.html): סיכום מסמכים רשמיים עם קישורים למקור.
+- [איך מבצעים סקר](https://radiationtest.co.il/how-survey.html): לפי נוהל המדידה של המשרד, מהדורה 02.
+- [מדידה מול חישוב](https://radiationtest.co.il/measurement-vs-calculation.html)
+- [סידור פאזות](https://radiationtest.co.il/phase-arrangement.html)
+- [הטמנה והעתקה](https://radiationtest.co.il/undergrounding-relocation.html)
+- [תכנון אזורי שהייה](https://radiationtest.co.il/occupancy-zones.html)
+- [עבודה מול הרשויות](https://radiationtest.co.il/authorities.html)
+- [מחשבונים](https://radiationtest.co.il/calculators.html): אינדיקטיביים בלבד.
+- [שאלות ותשובות](https://radiationtest.co.il/faq.html)
+
+## יצירת קשר
+טלפון משרד 03-6022210 · info@razore.co.il
